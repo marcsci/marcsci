@@ -2,6 +2,12 @@
 
 MEng Computer Science @ University of Bristol
 
+Links:
+
+[LinkedIn](https://www.linkedin.com/in/marcsci)
+[X/Twitter](https://x.com/marcsci_)
+[YouTube](https://youtube.com/@marc_sci)
+
 <!--
 **marcsci/marcsci** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
